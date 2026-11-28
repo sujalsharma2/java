@@ -1,0 +1,21 @@
+$kind: http-request
+url: http://localhost:8080/api/user/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"abcgmail.com\",\r
+
+    \    \"password\": \"abc@1234\",\r
+
+    \    \"firstName\": \"John\",\r
+
+    \    \"lastName\": \"Doe\",\r
+
+    \    \"createAT\": \"2026-08-29T16:12:23.224Z\",\r
+
+    \    \"updateAT\": \"2026-08-29T16:12:23.224Z\"\r
+
+    }"
+order: 2000

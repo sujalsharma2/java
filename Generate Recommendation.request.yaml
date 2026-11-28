@@ -1,0 +1,37 @@
+$kind: http-request
+url: http://localhost:8080/api/recommendation/generate
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \        \"activityid\":\"8234048c-f00e-4e65-91c7-6f7ff7fa863d\",\r
+
+    \        \"userid\": \"b936b7b6-6046-4753-a3f1-ee946f54819f\",\r
+
+    \            \"improvement\": [\r
+
+    \                \"Increase duration by 10%\",\r
+
+    \                \"Try interval training\"\r
+
+    \            ],\r
+
+    \            \"suggestons\": [\r
+
+    \                \"Warm uo for atleast 5 minutes\",\r
+
+    \                \"Stay hydrated\"\r
+
+    \            ],\r
+
+    \            \"safety\": [\r
+
+    \                \"Listen to your Body\",\r
+
+    \                \"Don't overExert\"\r
+
+    \            ]\r
+
+    }"
+order: 5000

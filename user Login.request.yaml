@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:8080/api/user/login
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"email\": \"abc@gmail.com\",\r
+
+    \    \"password\": \"abc@1234\"\r
+
+    }"
+order: 1694
